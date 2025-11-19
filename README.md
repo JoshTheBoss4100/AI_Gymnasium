@@ -69,7 +69,7 @@ To create a custom Gymnasium environment, you need to:
 
 4. **Follow the Gymnasium API:**
    - `reset()` returns: `(observation, info)`
-   - `step(action)` returns: `(observation, reward, terminated, truncated, info)`
+   - `step(action)` returns: `(observation, reward, terminated, info)`
 
 ## Example Environment
 
